@@ -12,3 +12,8 @@ Varredura do catálogo de cartas Pokémon usando o autocomplete da LigaPokemon:
   set_total, name_pt, name_en, image).
 - Cobertura: numerações `NNN/TTT` e `NNNJP/TTT`. Promos com códigos (ex.: `XY-P`, `SWSH`)
   podem ficar incompletas. Preços não estão neste endpoint.
+
+## pdv_tcg
+
+Engenharia reversa do `PDV_TCG.exe` (banco, API local) e exportação dos dados do PDV
+para o site: ver [`pdv_tcg/README.md`](pdv_tcg/README.md).
